@@ -1,0 +1,354 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import url('https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css');
+
+:root {
+    --bg-color: #f1f5f9;
+    --text-color: #0f172a;
+    --text-muted: #475569;
+    --card-bg: #ffffff;
+    --card-border: #e2e8f0;
+    --surface-subtle: #f8fafc;
+    --primary-color: #0b5ed7;
+    --primary-soft: rgba(11, 94, 215, 0.1);
+    --accent-color: #d9822b;
+    --input-bg: #ffffff;
+    --input-border: #cbd5e1;
+    --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+body.intunecat {
+    --bg-color: #0f1115;
+    --text-color: #f1f5f9;
+    --text-muted: #94a3b8;
+    --card-bg: #181b21;
+    --card-border: #282d37;
+    --surface-subtle: #20242c;
+    --primary-color: #3b82f6;
+    --primary-soft: rgba(59, 130, 246, 0.16);
+    --accent-color: #f59e0b;
+    --input-bg: #22262f;
+    --input-border: #374151;
+    --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+body.contrast-ridicat {
+    --bg-color: #000000;
+    --text-color: #ffff00;
+    --text-muted: #ffffff;
+    --card-bg: #000000;
+    --card-border: #ffff00;
+    --surface-subtle: #111111;
+    --primary-color: #ffff00;
+    --primary-soft: rgba(255, 255, 0, 0.2);
+    --input-bg: #000000;
+    --input-border: #ffff00;
+}
+
+body.contrast-ridicat .price-pill,
+body.contrast-ridicat .btn-primary,
+body.contrast-ridicat .btn-success {
+    background-color: #ffff00 !important;
+    color: #000000 !important;
+    border: 2px solid #ffff00 !important;
+    font-weight: 800 !important;
+}
+
+html {
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+html.text-marit {
+    font-size: 115%;
+}
+
+/* Mod Jos (Scaun Rulant) */
+body.mod-scaun-rulant main {
+    margin-top: 22vh !important;
+    padding-bottom: 7.5rem !important;
+}
+
+body.mod-scaun-rulant .a11y-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 1030;
+    border-top: 2px solid var(--primary-color);
+    border-bottom: none;
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.15);
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Bara de Accesibilitate */
+.a11y-bar {
+    background-color: var(--surface-subtle);
+    border-bottom: 1px solid var(--card-border);
+    font-size: 0.85rem;
+}
+
+.navbar-custom {
+    background-color: var(--card-bg);
+    border-bottom: 1px solid var(--card-border);
+    box-shadow: var(--shadow-sm);
+}
+
+.navbar-brand {
+    color: var(--text-color) !important;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+}
+
+/* Indicator pași (Stepper) */
+.stepper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.step-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--text-muted);
+}
+
+.step-circle {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--surface-subtle);
+    border: 2px solid var(--card-border);
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.step-item.active {
+    color: var(--primary-color);
+}
+
+.step-item.active .step-circle {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: #ffffff;
+}
+
+body.contrast-ridicat .step-item.active .step-circle {
+    color: #000000;
+}
+
+.step-item.done {
+    color: #16a34a;
+}
+
+.step-item.done .step-circle {
+    background-color: #16a34a;
+    border-color: #16a34a;
+    color: #ffffff;
+}
+
+.step-line {
+    width: 24px;
+    height: 2px;
+    background-color: var(--card-border);
+}
+
+/* Carduri */
+.card-modern {
+    background-color: var(--card-bg);
+    color: var(--text-color);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    box-shadow: var(--shadow-md);
+}
+
+.surface-box {
+    background-color: var(--surface-subtle);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+}
+
+/* Carduri selecție bilete */
+.ticket-option {
+    display: block;
+    text-decoration: none;
+    color: var(--text-color);
+    background-color: var(--card-bg);
+    border: 2px solid var(--card-border);
+    border-radius: 16px;
+    padding: 1.25rem;
+    transition: all 0.2s ease;
+    box-shadow: var(--shadow-sm);
+}
+
+.ticket-option:hover,
+.ticket-option:focus {
+    border-color: var(--primary-color);
+    background-color: var(--primary-soft);
+    color: var(--text-color);
+    transform: translateY(-2px);
+}
+
+.price-pill {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+    white-space: nowrap;
+    text-align: center;
+}
+
+/* Formulare */
+.form-control,
+.form-select {
+    background-color: var(--input-bg) !important;
+    color: var(--text-color) !important;
+    border: 1px solid var(--input-border) !important;
+    border-radius: 10px;
+    min-height: 48px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 0 0 0.25rem rgba(59, 130, 246, 0.25) !important;
+}
+
+.form-control::placeholder {
+    color: var(--text-muted) !important;
+    opacity: 0.75;
+}
+
+.text-muted,
+.form-text {
+    color: var(--text-muted) !important;
+}
+
+/* Ținte tactile Legea lui Fitts */
+.btn-target {
+    min-height: 48px;
+    font-weight: 600;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid var(--primary-color) !important;
+    outline-offset: 2px;
+}
+
+.digital-ticket {
+    border: 2px dashed var(--primary-color);
+    background-color: var(--surface-subtle);
+    border-radius: 16px;
+}
+
+.qr-box {
+    width: 96px;
+    height: 96px;
+    background: #ffffff;
+    color: #0f172a;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #cbd5e1;
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN — TELEFOANE MOBILE (< 576px)
+   ========================================================= */
+@media (max-width: 576px) {
+    .a11y-bar .container {
+        justify-content: center !important;
+        text-align: center;
+    }
+
+    .a11y-bar .btn {
+        flex: 1 1 45%;
+        min-height: 40px;
+        font-size: 0.8rem;
+    }
+
+    .navbar-brand span {
+        font-size: 0.95rem;
+    }
+
+    .step-line {
+        width: 12px;
+    }
+
+    .step-item span:last-child {
+        font-size: 0.78rem;
+    }
+
+    .ticket-option .d-flex.justify-content-between {
+        flex-direction: column;
+        align-items: stretch !important;
+    }
+
+    .price-pill {
+        width: 100%;
+        margin-top: 0.5rem;
+    }
+
+    .card-modern {
+        padding: 1.25rem !important;
+        border-radius: 12px;
+    }
+
+    .digital-ticket .d-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .qr-box {
+        margin: 0.75rem auto 0;
+    }
+
+    body.mod-scaun-rulant main {
+        margin-top: 12vh !important;
+        padding-bottom: 9.5rem !important;
+    }
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN — TABLETE & ECRANE KIOSK (> 768px)
+   ========================================================= */
+@media (min-width: 768px) {
+    .ticket-option {
+        padding: 1.5rem 1.75rem;
+    }
+}
