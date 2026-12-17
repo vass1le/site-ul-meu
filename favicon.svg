@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Fundal albastru închis cu colțuri rotunjite (60-30-10) -->
+  <rect width="32" height="32" rx="6" fill="#0b5ed7" />
+  
+  <!-- Biletul portocaliu (culoarea de accent) -->
+  <g transform="rotate(-15 16 16)">
+    <!-- Corpul biletului cu decupaje laterale -->
+    <path d="M 6 8 L 26 8 A 2 2 0 0 1 28 10 L 28 14 A 2 2 0 0 0 26 16 A 2 2 0 0 0 28 18 L 28 22 A 2 2 0 0 1 26 24 L 6 24 A 2 2 0 0 1 4 22 L 4 18 A 2 2 0 0 0 6 16 A 2 2 0 0 0 4 14 L 4 10 A 2 2 0 0 1 6 8 Z" fill="#d9822b" />
+    
+    <!-- Linia de perforare a biletului -->
+    <line x1="21" y1="9" x2="21" y2="23" stroke="#0b5ed7" stroke-width="1" stroke-dasharray="2 1.5" />
+    
+    <!-- Stilizare autobuz / transport (interiorul biletului) -->
+    <rect x="8" y="11" width="10" height="10" rx="1.5" fill="#faf7f2" />
+    <!-- Parbrizul -->
+    <rect x="10" y="13" width="6" height="3" rx="0.5" fill="#d9822b" />
+    <!-- Faruri -->
+    <circle cx="10.5" cy="19" r="0.8" fill="#d9822b" />
+    <circle cx="15.5" cy="19" r="0.8" fill="#d9822b" />
+    <!-- Grila / bară protectoare -->
+    <rect x="11.5" y="18" width="3" height="1" rx="0.2" fill="#d9822b" />
+  </g>
+</svg>
